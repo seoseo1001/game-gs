@@ -1,0 +1,6 @@
+{
+  "name": "심야 편의점 진상 손님",
+  "description": "서류에서 모순을 찾아 승인·거절을 판정하고 시급을 올리는 심야 편의점 알바 추리 웹 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
